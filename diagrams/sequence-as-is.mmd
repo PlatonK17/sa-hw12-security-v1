@@ -1,0 +1,8 @@
+sequenceDiagram
+    actor U as Покупатель
+    participant F as Браузер
+    participant S as Магазин
+    U->>F: Повторно входит в аккаунт
+    F->>S: Запрос входа с email и password в URL
+    Note over F,S: E-03. Параметры видны в Network
+    Note over F,S: Метод и статус ответа на снимке не видны
